@@ -1,0 +1,32 @@
+# Environment files
+.env
+
+# Build folders
+target/
+dist/
+build/
+
+# Node modules
+node_modules/
+
+# IDE files
+.idea/
+.vscode/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Eclipse files
+.project
+.classpath
+.settings/
+
+# Temporary files
+temp/

@@ -1,0 +1,24 @@
+MySQL Root Password Reset Instructions:
+
+1. Open Command Prompt as Administrator (right-click, Run as Administrator)
+
+2. Stop MySQL service:
+   net stop MySQL80
+
+3. Start MySQL in safe mode (skip authentication):
+   "C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe" --skip-grant-tables --console
+
+4. Open a SECOND Command Prompt as Administrator and connect:
+   "C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe" -u root
+
+5. In the MySQL prompt, run these commands:
+   ALTER USER 'root'@'localhost' IDENTIFIED BY 'Admin@123';
+   FLUSH PRIVILEGES;
+   EXIT;
+
+6. Go back to the first Command Prompt and stop MySQL (Ctrl+C)
+
+7. Start MySQL service normally:
+   net start MySQL80
+
+After this, your root password will be 'Admin@123' and the application should work!
